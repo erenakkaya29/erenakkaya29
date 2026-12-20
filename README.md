@@ -1,15 +1,11 @@
 # Arda Eren Akkaya
 
-I study at Politecnico di Milano and build Python tools for voice interfaces and backend services.
+I'm building [Personal Agent](https://github.com/erenakkaya29/personal-agent), a Turkish assistant in Python that can call tools and pick up a conversation after a restart.
+
+The [main loop](https://github.com/erenakkaya29/personal-agent/blob/main/agent/core.py) handles tool calls and decides when to stop. Conversation history lives in SQLite. The [tests](https://github.com/erenakkaya29/personal-agent/tree/main/tests) cover tool failures and keeping conversations separate across sessions.
 
 ## Bir Saniye
 
-When a caller says a number in Turkish, should a voice assistant transcribe it again or ask the caller to repeat it? I compare Whisper transcripts and decoding time, with a browser demo that lets you interrupt the assistant mid-sentence.
+If a voice assistant mishears a number, should it transcribe the audio again or ask the caller to repeat it?
 
-[Try the audio demo](https://erenakkaya29.github.io/bir-saniye/) | [Explore the experiment](https://github.com/erenakkaya29/bir-saniye)
-
-## Device Inventory API
-
-I built a small FastAPI service to practice request validation and API key authentication. You can try it locally in Swagger UI with a sample inventory of laptops and monitors.
-
-[Run the API](https://github.com/erenakkaya29/api-practice-inventory#run-locally)
+In [Bir Saniye](https://github.com/erenakkaya29/bir-saniye), I compare Whisper transcripts of Turkish recordings to see when a second pass helps. You can [try the demo](https://erenakkaya29.github.io/bir-saniye/), interrupt the assistant and compare both transcripts with what you heard.
